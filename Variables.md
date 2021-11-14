@@ -41,21 +41,24 @@ Different forms (a column, b row):
 | List   | Removes the first a numbers from the list | As long as all values in list are string, it will remove all substrings b<sub>i</sub> for values in b. | Remove any element from b that is in a |
 
 ### Multiply
+In the form `a * b`
+Different forms (a column, b row):
+
+|  a * b | Number                                   | String                 | List (these might change) |
+|--------|------------------------------------------|------------------------|---------------------------|
+| Number | Arithmetic operation a*b                 | Repeats string b times | Invalid operation         |
+| String | Repeats string a times                   | Invalid operation      | Invalid operation         |
+| List   | Invalid operation (returns empty string) | Invalid operation      | Invalid operation         |
+
 ### Divide
+In the form `a / b`
+Different forms (a column, b row):
+
+|  a / b | Number                   | String                            | List                            |
+|--------|--------------------------|-----------------------------------|---------------------------------|
+| Number | Arithmetic operation a/b | Takes character a<sub>b</sub> out | Takes element a<sub>b</sub> out |
+| String | Invalid operation        | Invalid operation                 | Invalid operation               |
+| List   | Invalid operation        | Invalid operation                 | Invalid operation               |
+
 ### Index/exponentiate
-Numbers can be used with various operators:
-- add - `a + b`
-- subtract - `a - b`
-- divide - `a / b`
-- multiply - `a*b`
-- index/exponentiate - `a ^ b`
-These will respect the BIDMAS/PEMDAS order.
-
-### String
-Stores an array of characters of length x >= 0.
-- add - concatenates strings
-- subtract - `a - b` - removes all occurrences of string b in a
-- divide - cannot divide string by string
-- multiply - ``
-
 ## Equality operators
