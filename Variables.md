@@ -7,7 +7,7 @@ for storing a value into the variable name.
 
 Thus, for storing the value 5 into the variable a, use:
 `a <- 5`
-This will work similarly to other languages.
+This will work similarly to other languages, however, do note that **EVERYTHING** returns a variable in pseudocode, even if it is null (i.e. 0)
 
 ## Data types
 There are three main data types: number, string and list.
