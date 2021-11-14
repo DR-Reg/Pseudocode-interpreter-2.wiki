@@ -19,11 +19,11 @@ To change a number into a string, add an empty string to it. i.e. `a <- a + â€œâ
 ### String
 Stores an array of characters of length x >= 0.
 To change a string into a number, use special function toNum(a). (see functions)
-To change a string into a list of its characters, use the _string_ toList(a) function. (see standard library)
+To change a string into a list of its characters, use the \_string\_ toList(a) function. (see standard library)
 
 ### List
 Stores an array of Strings, Numbers or other Lists of size x >= 0.
-It can be turned into a string as long as its elements are all strings or numbers by using the _list_ toString(a) function. (see standard library)
+It can be turned into a string as long as its elements are all strings or numbers by using the \_list\_ toString(a) function. (see standard library)
 
 ## Operators
 They will respect BIDMAS/PEMDAS ORDER
