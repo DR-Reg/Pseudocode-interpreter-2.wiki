@@ -69,7 +69,7 @@ Different forms (a column, b row):
 | List   | Invalid operation        | Invalid operation                 | Invalid operation               |
 
 ### Index/exponentiate
-In the form `a / b`
+In the form `a ^ b`
 Different forms (a column, b row):
 
 |  a ^ b | Number                             | String                            | List                            |
