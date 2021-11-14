@@ -11,15 +11,19 @@ This will work similarly to other languages.
 
 ## Data types
 There are three main data types: number, string and list.
+
 ### Number
 Stores a floating point value in the range -3.4028235E+38 to 3.4028235E+38, with a precision of 6 or 7 decimal places.
+
 ### String
 Stores an array of characters of length x >= 0.
+
 ### List
 Stores an array of Strings, Numbers or other Lists of size x >= 0.
 
 ## Operators
 They will respect BIDMAS/PEMDAS ORDER
+
 ### Add
 In the form `a + b`
 Different forms (a column, b row):
