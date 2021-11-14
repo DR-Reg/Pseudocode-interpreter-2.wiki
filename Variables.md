@@ -13,15 +13,18 @@ This will work similarly to other languages, however, do note that **EVERYTHING*
 There are three main data types: number, string and list.
 
 ### Number
+Declared using e.g. `a <- 5`
 Stores a floating point value in the range -3.4028235E+38 to 3.4028235E+38, with a precision of 6 or 7 decimal places.
 To change a number into a string, add an empty string to it. i.e. `a <- a + “”` makes number a its string counterpart.
 
 ### String
+Declared using e.g. `a <- “hello world"`
 Stores an array of characters of length x >= 0.
 To change a string into a number, use special function toNum(a). (see functions)
 To change a string into a list of its characters, use the \_string\_ toList(a) function. (see standard library)
 
 ### List
+Declared using e.g. `a <- [1,”hi”,[2,”ho”]]`
 Stores an array of Strings, Numbers or other Lists of size x >= 0.
 It can be turned into a string as long as its elements are all strings or numbers by using the \_list\_ toString(a) function. (see standard library)
 
